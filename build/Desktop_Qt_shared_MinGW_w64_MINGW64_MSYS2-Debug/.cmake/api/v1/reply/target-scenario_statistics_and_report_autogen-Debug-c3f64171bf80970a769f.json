@@ -1,0 +1,71 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"scenarios/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "scenario_statistics_and_report_autogen_timestamp_deps::@ba80617acfd4b114728e"
+		}
+	],
+	"id" : "scenario_statistics_and_report_autogen::@ba80617acfd4b114728e",
+	"isGeneratorProvided" : true,
+	"name" : "scenario_statistics_and_report_autogen",
+	"paths" : 
+	{
+		"build" : "scenarios",
+		"source" : "scenarios"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1,
+				2
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/scenarios/CMakeFiles/scenario_statistics_and_report_autogen",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/scenarios/CMakeFiles/scenario_statistics_and_report_autogen.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/scenarios/scenario_statistics_and_report_autogen/timestamp.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}

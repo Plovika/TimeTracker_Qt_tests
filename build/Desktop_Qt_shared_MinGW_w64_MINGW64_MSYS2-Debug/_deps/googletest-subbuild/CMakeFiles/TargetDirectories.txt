@@ -1,0 +1,3 @@
+D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-subbuild/CMakeFiles/googletest-populate.dir
+D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-subbuild/CMakeFiles/edit_cache.dir
+D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-subbuild/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,10 @@
+function(add_scenario scenario_name source_file)
+    add_executable(${scenario_name} ${source_file})
+    target_link_libraries(${scenario_name} PRIVATE timetracker_core)
+    target_include_directories(${scenario_name} PRIVATE ${CMAKE_SOURCE_DIR}/include)
+endfunction()
+
+add_scenario(scenario_create_and_complete scenario_create_and_complete.cpp)
+add_scenario(scenario_timer_conflict scenario_timer_conflict.cpp)
+add_scenario(scenario_statistics_and_report scenario_statistics_and_report.cpp)
+add_scenario(scenario_save_and_load scenario_save_and_load.cpp)

@@ -1,0 +1,34 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"scenarios/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 0,
+			"id" : "timetracker_core::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "scenario_create_and_complete_autogen_timestamp_deps::@ba80617acfd4b114728e",
+	"isGeneratorProvided" : true,
+	"name" : "scenario_create_and_complete_autogen_timestamp_deps",
+	"paths" : 
+	{
+		"build" : "scenarios",
+		"source" : "scenarios"
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}

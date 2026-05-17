@@ -1,0 +1,7 @@
+test_task 5 0.0101261
+test_taskmanager 5 0.0751329
+test_statistics 5 0.00855776
+test_reports 2 0.0846531
+test_appfacade 0 0
+test_authmanager 5 0.0224867
+---

@@ -1,0 +1,7 @@
+test_appfacade_autogen/timestamp: \
+	D:/TimeTracker_Qt_tests/tests/CMakeLists.txt \
+	D:/TimeTracker_Qt_tests/tests/test_appfacade.cpp \
+	D:/msys64/mingw64/share/cmake/Modules/ExternalProject/shared_internal_commands.cmake \
+	D:/msys64/mingw64/share/cmake/Modules/FetchContent.cmake \
+	D:/msys64/mingw64/share/cmake/Modules/FetchContent/CMakeLists.cmake.in \
+	D:/msys64/mingw64/bin/cmake.exe

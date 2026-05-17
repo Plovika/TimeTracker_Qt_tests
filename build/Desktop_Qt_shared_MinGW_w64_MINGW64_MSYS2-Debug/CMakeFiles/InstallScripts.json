@@ -1,0 +1,12 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/cmake_install.cmake",
+		"D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/tests/cmake_install.cmake",
+		"D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-build/cmake_install.cmake",
+		"D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-build/googlemock/cmake_install.cmake",
+		"D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-build/googletest/cmake_install.cmake",
+		"D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/scenarios/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
