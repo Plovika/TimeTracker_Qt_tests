@@ -1,0 +1,21 @@
+# ninja log v6
+35332	35423	8007456655685193	D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	2c7aae00969f60ac
+35423	35530	8007456656776568	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	badfc97a4c11c7e8
+35423	35530	8007456656776568	D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	badfc97a4c11c7e8
+35078	35211	8007456653524659	D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	52ec4f63797b4e00
+35605	35671	8007456658193610	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	883c63d0fb0348c8
+35671	35757	8007456659019289	CMakeFiles/googletest-populate-complete	5be818d90b5fc2c1
+35671	35757	8007456659019289	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	5be818d90b5fc2c1
+47	35078	8007456652177429	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	a30f0e607cf9b06d
+47	35078	8007456652177429	D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	a30f0e607cf9b06d
+35671	35757	8007456659019289	D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-subbuild/CMakeFiles/googletest-populate-complete	5be818d90b5fc2c1
+35211	35332	8007456654770814	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	63ab90fa15fb8d5
+35671	35757	8007456659019289	D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	5be818d90b5fc2c1
+35332	35423	8007456655685193	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	2c7aae00969f60ac
+1	47	8007456301949774	D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	997bc2e36bad5bf7
+1	47	8007456301949774	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	997bc2e36bad5bf7
+35211	35332	8007456654770814	D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	63ab90fa15fb8d5
+35078	35211	8007456653524659	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	52ec4f63797b4e00
+35605	35671	8007456658193610	D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	883c63d0fb0348c8
+35530	35605	8007456657517677	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	7dbe94fa3fa3ace0
+35530	35605	8007456657517677	D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	7dbe94fa3fa3ace0

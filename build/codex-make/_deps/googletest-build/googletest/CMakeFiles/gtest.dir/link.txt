@@ -1,0 +1,2 @@
+C:\Users\Catherine\gcc\bin\ar.exe qc ..\..\..\lib\libgtest.a CMakeFiles/gtest.dir/gtest_autogen/mocs_compilation.cpp.obj "CMakeFiles/gtest.dir/src/gtest-all.cc.obj"
+C:\Users\Catherine\gcc\bin\ranlib.exe ..\..\..\lib\libgtest.a

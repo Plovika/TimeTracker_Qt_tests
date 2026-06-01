@@ -1,22 +1,26 @@
 #include "AuthManager.h"
+#include "test_environment.h"
 
 #include <QDir>
 #include <QFile>
-#include <QTemporaryDir>
 #include <gtest/gtest.h>
+
+const bool qtTestEnvironmentRegistered = tt::test::registerQtTestEnvironment();
 
 class AuthManagerTests : public ::testing::Test {
 protected:
-    QTemporaryDir tempDir;
     AuthManager& auth = AuthManager::instance();
+    QString sandboxPath;
 
     void SetUp() override {
+        sandboxPath = tt::test::createSandbox();
         auth.clear();
-        auth.setStorageFile(tempDir.path() + QDir::separator() + "users.json");
+        auth.setStorageFile(sandboxPath + QDir::separator() + "users.json");
     }
 
     void TearDown() override {
         auth.clear();
+        QDir(sandboxPath).removeRecursively();
     }
 };
 
@@ -99,7 +103,7 @@ TEST_F(AuthManagerTests, SaveAndLoadRestoresUsers) {
 }
 
 TEST_F(AuthManagerTests, LoadReturnsTrueWhenFileDoesNotExist) {
-    auth.setStorageFile(tempDir.path() + QDir::separator() + "missing_users.json");
+    auth.setStorageFile(sandboxPath + QDir::separator() + "missing_users.json");
     EXPECT_TRUE(auth.load());
     EXPECT_EQ(auth.userCount(), 0);
 }

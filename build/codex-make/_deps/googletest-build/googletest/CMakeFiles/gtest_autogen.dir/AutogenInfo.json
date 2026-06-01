@@ -1,0 +1,91 @@
+{
+	"AUTOGEN_COMMAND_LINE_LENGTH_MAX" : 32000,
+	"BUILD_DIR" : "D:/TimeTracker_Qt_tests/build/codex-make/_deps/googletest-build/googletest/gtest_autogen",
+	"CMAKE_BINARY_DIR" : "D:/TimeTracker_Qt_tests/build/codex-make",
+	"CMAKE_CURRENT_BINARY_DIR" : "D:/TimeTracker_Qt_tests/build/codex-make/_deps/googletest-build/googletest",
+	"CMAKE_CURRENT_SOURCE_DIR" : "D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-src/googletest",
+	"CMAKE_EXECUTABLE" : "D:/msys64/mingw64/bin/cmake.exe",
+	"CMAKE_LIST_FILES" : 
+	[
+		"D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-src/googletest/CMakeLists.txt",
+		"D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-src/googletest/cmake/internal_utils.cmake",
+		"D:/msys64/mingw64/share/cmake/Modules/CMakePackageConfigHelpers.cmake",
+		"D:/msys64/mingw64/share/cmake/Modules/WriteBasicConfigVersionFile.cmake",
+		"D:/msys64/mingw64/share/cmake/Modules/BasicConfigVersion-AnyNewerVersion.cmake.in",
+		"D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-src/googletest/cmake/Config.cmake.in",
+		"D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-src/googletest/cmake/gtest.pc.in",
+		"D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-src/googletest/cmake/gtest_main.pc.in"
+	],
+	"CMAKE_SOURCE_DIR" : "D:/TimeTracker_Qt_tests",
+	"CROSS_CONFIG" : false,
+	"DEP_FILE" : "D:/TimeTracker_Qt_tests/build/codex-make/_deps/googletest-build/googletest/gtest_autogen/deps",
+	"DEP_FILE_RULE_NAME" : "gtest_autogen/timestamp",
+	"HEADERS" : [],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "D:/TimeTracker_Qt_tests/build/codex-make/_deps/googletest-build/googletest/gtest_autogen/include",
+	"MOC_COMPILATION_FILE" : "D:/TimeTracker_Qt_tests/build/codex-make/_deps/googletest-build/googletest/gtest_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : [],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-src/googletest/include",
+		"D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-src/googletest",
+		"C:/Users/Catherine/gcc/include/c++/14.1.0",
+		"C:/Users/Catherine/gcc/include/c++/14.1.0/x86_64-w64-mingw32",
+		"C:/Users/Catherine/gcc/include/c++/14.1.0/backward",
+		"C:/Users/Catherine/gcc/lib/gcc/x86_64-w64-mingw32/14.1.0/include",
+		"C:/Users/Catherine/gcc/lib/gcc/x86_64-w64-mingw32/14.1.0/include-fixed",
+		"C:/Users/Catherine/gcc/x86_64-w64-mingw32/include"
+	],
+	"MOC_MACRO_NAMES" : 
+	[
+		"Q_OBJECT",
+		"Q_GADGET",
+		"Q_NAMESPACE",
+		"Q_NAMESPACE_EXPORT",
+		"Q_GADGET_EXPORT",
+		"Q_ENUM_NS"
+	],
+	"MOC_OPTIONS" : [],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : 
+	[
+		"C:/Users/Catherine/gcc/bin/c++.exe",
+		"-std=c++20",
+		"-dM",
+		"-E",
+		"-c",
+		"D:/msys64/mingw64/share/cmake/Modules/CMakeCXXCompilerABI.cpp"
+	],
+	"MOC_PREDEFS_FILE" : "D:/TimeTracker_Qt_tests/build/codex-make/_deps/googletest-build/googletest/gtest_autogen/moc_predefs.h",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : [],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 12,
+	"PARSE_CACHE_FILE" : "D:/TimeTracker_Qt_tests/build/codex-make/_deps/googletest-build/googletest/CMakeFiles/gtest_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "D:/msys64/mingw64/share/qt6/bin/moc.exe",
+	"QT_UIC_EXECUTABLE" : "D:/msys64/mingw64/share/qt6/bin/uic.exe",
+	"QT_VERSION_MAJOR" : 6,
+	"QT_VERSION_MINOR" : 9,
+	"SETTINGS_FILE" : "D:/TimeTracker_Qt_tests/build/codex-make/_deps/googletest-build/googletest/CMakeFiles/gtest_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[
+			"D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-src/googletest/src/gtest-all.cc",
+			"MU",
+			null
+		]
+	],
+	"UIC_OPTIONS" : [],
+	"UIC_SEARCH_PATHS" : [],
+	"UIC_SKIP" : [],
+	"UIC_UI_FILES" : [],
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

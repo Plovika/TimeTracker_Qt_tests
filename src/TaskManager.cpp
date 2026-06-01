@@ -21,7 +21,10 @@ TaskManager& TaskManager::instance() {
 }
 
 void TaskManager::setStorageFile(const QString& filePath) {
-    m_storageFile = filePath;
+    if (filePath.trimmed().isEmpty()) {
+        return;
+    }
+    m_storageFile = QFileInfo(filePath).absoluteFilePath();
 }
 
 QString TaskManager::storageFile() const {

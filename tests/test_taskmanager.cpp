@@ -1,22 +1,26 @@
 #include "TaskManager.h"
+#include "test_environment.h"
 
 #include <QDir>
 #include <QFile>
-#include <QTemporaryDir>
 #include <gtest/gtest.h>
+
+const bool qtTestEnvironmentRegistered = tt::test::registerQtTestEnvironment();
 
 class TaskManagerTests : public ::testing::Test {
 protected:
-    QTemporaryDir tempDir;
     TaskManager& manager = TaskManager::instance();
+    QString sandboxPath;
 
     void SetUp() override {
+        sandboxPath = tt::test::createSandbox();
         manager.clear();
-        manager.setStorageFile(tempDir.path() + QDir::separator() + "tasks.json");
+        manager.setStorageFile(sandboxPath + QDir::separator() + "tasks.json");
     }
 
     void TearDown() override {
         manager.clear();
+        QDir(sandboxPath).removeRecursively();
     }
 };
 
@@ -259,7 +263,7 @@ TEST_F(TaskManagerTests, SaveAndLoadRestoresCompletedStateAndTime) {
 }
 
 TEST_F(TaskManagerTests, LoadReturnsTrueWhenStorageFileDoesNotExist) {
-    manager.setStorageFile(tempDir.path() + QDir::separator() + "missing.json");
+    manager.setStorageFile(sandboxPath + QDir::separator() + "missing.json");
     EXPECT_TRUE(manager.load());
     EXPECT_TRUE(manager.tasks().isEmpty());
 }

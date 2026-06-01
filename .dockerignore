@@ -1,0 +1,11 @@
+.git
+.idea
+build
+Testing
+out
+*.user
+*.obj
+*.a
+*.exe
+*.pdf
+scenario_tasks.json

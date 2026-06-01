@@ -1,0 +1,12 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/TimeTracker_Qt_tests/build/codex-make/cmake_install.cmake",
+		"D:/TimeTracker_Qt_tests/build/codex-make/tests/cmake_install.cmake",
+		"D:/TimeTracker_Qt_tests/build/codex-make/_deps/googletest-build/cmake_install.cmake",
+		"D:/TimeTracker_Qt_tests/build/codex-make/_deps/googletest-build/googlemock/cmake_install.cmake",
+		"D:/TimeTracker_Qt_tests/build/codex-make/_deps/googletest-build/googletest/cmake_install.cmake",
+		"D:/TimeTracker_Qt_tests/build/codex-make/scenarios/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

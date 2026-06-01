@@ -1,6 +1,8 @@
 #include "Reports.h"
 
 #include <QDate>
+#include <QDir>
+#include <QFileInfo>
 #include <QPainter>
 #include <QPageSize>
 #include <QPdfWriter>
@@ -56,6 +58,12 @@ bool Report::exportPdf(const QString& filePath, const QVector<Task>& tasks) cons
     if (filePath.trimmed().isEmpty()) {
         return false;
     }
+
+    const QFileInfo info(filePath);
+    if (!info.absolutePath().isEmpty() && !QDir().mkpath(info.absolutePath())) {
+        return false;
+    }
+
     QPdfWriter writer(filePath);
     writer.setPageSize(QPageSize(QPageSize::A4));
     writer.setResolution(120);

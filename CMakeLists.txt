@@ -37,6 +37,19 @@ target_link_libraries(timetracker_core PUBLIC
     ${QT_PACKAGE}::PrintSupport
 )
 
+add_executable(TimeTrackerCli
+    src/cli_main.cpp
+)
+
+target_include_directories(TimeTrackerCli PRIVATE
+    ${CMAKE_CURRENT_SOURCE_DIR}/include
+)
+
+target_link_libraries(TimeTrackerCli PRIVATE
+    timetracker_core
+    ${QT_PACKAGE}::Core
+)
+
 add_executable(TimeTrackerQt
     src/main.cpp
     src/MainWindow.cpp
