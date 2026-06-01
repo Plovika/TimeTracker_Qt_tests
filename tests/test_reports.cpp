@@ -1,31 +1,12 @@
 #include "Reports.h"
+#include "test_environment.h"
 
 #include <QDateTime>
 #include <QDir>
 #include <QFile>
-#include <QGuiApplication>
-#include <QTemporaryDir>
 #include <gtest/gtest.h>
 
-class QtGuiAppEnvironment final : public ::testing::Environment {
-public:
-    void SetUp() override {
-        if (QCoreApplication::instance() == nullptr) {
-            static int argc = 1;
-            static char arg0[] = "test_reports";
-            static char* argv[] = {arg0, nullptr};
-            app = new QGuiApplication(argc, argv);
-        }
-    }
-
-private:
-    QGuiApplication* app = nullptr;
-};
-
-const bool qtGuiAppRegistered = [] {
-    ::testing::AddGlobalTestEnvironment(new QtGuiAppEnvironment);
-    return true;
-}();
+const bool qtTestEnvironmentRegistered = tt::test::registerQtTestEnvironment();
 
 // ReportFactory::createReport() — 5 тестов
 TEST(ReportFactoryTests, CreatesDayReportByEnglishName) {
@@ -149,8 +130,8 @@ TEST(ReportExportPdfTests, EmptyPathReturnsFalse) {
 }
 
 TEST(ReportExportPdfTests, DayReportCreatesNonEmptyPdfFile) {
-    QTemporaryDir dir;
-    const QString path = dir.path() + QDir::separator() + "day_report.pdf";
+    const QString sandboxPath = tt::test::createSandbox();
+    const QString path = sandboxPath + QDir::separator() + "day_report.pdf";
     DayReport report;
     QVector<Task> tasks{Task(1, "PDF", "")};
 
@@ -160,8 +141,8 @@ TEST(ReportExportPdfTests, DayReportCreatesNonEmptyPdfFile) {
 }
 
 TEST(ReportExportPdfTests, WeekReportCreatesNonEmptyPdfFile) {
-    QTemporaryDir dir;
-    const QString path = dir.path() + QDir::separator() + "week_report.pdf";
+    const QString sandboxPath = tt::test::createSandbox();
+    const QString path = sandboxPath + QDir::separator() + "week_report.pdf";
     WeekReport report;
     QVector<Task> tasks{Task(1, "PDF неделя", "")};
 
@@ -171,8 +152,8 @@ TEST(ReportExportPdfTests, WeekReportCreatesNonEmptyPdfFile) {
 }
 
 TEST(ReportExportPdfTests, PdfExportWorksForEmptyTaskList) {
-    QTemporaryDir dir;
-    const QString path = dir.path() + QDir::separator() + "empty_report.pdf";
+    const QString sandboxPath = tt::test::createSandbox();
+    const QString path = sandboxPath + QDir::separator() + "empty_report.pdf";
     DayReport report;
     QVector<Task> tasks;
 
@@ -181,8 +162,8 @@ TEST(ReportExportPdfTests, PdfExportWorksForEmptyTaskList) {
 }
 
 TEST(ReportExportPdfTests, PdfExportWorksForSeveralTasks) {
-    QTemporaryDir dir;
-    const QString path = dir.path() + QDir::separator() + "many_tasks_report.pdf";
+    const QString sandboxPath = tt::test::createSandbox();
+    const QString path = sandboxPath + QDir::separator() + "many_tasks_report.pdf";
     WeekReport report;
 
     QVector<Task> tasks{Task(1, "A", ""), Task(2, "B", ""), Task(3, "C", "")};

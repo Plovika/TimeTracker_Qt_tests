@@ -1,0 +1,2 @@
+C:\Users\Catherine\gcc\bin\ar.exe qc ..\..\..\lib\libgmock.a CMakeFiles/gmock.dir/gmock_autogen/mocs_compilation.cpp.obj "CMakeFiles/gmock.dir/src/gmock-all.cc.obj"
+C:\Users\Catherine\gcc\bin\ranlib.exe ..\..\..\lib\libgmock.a

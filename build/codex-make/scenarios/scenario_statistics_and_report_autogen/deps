@@ -1,0 +1,4 @@
+scenario_statistics_and_report_autogen/timestamp: \
+	D:/TimeTracker_Qt_tests/scenarios/CMakeLists.txt \
+	D:/TimeTracker_Qt_tests/scenarios/scenario_statistics_and_report.cpp \
+	D:/msys64/mingw64/bin/cmake.exe

@@ -1,0 +1,589 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						5
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						42,
+						43,
+						44
+					]
+				},
+				{
+					"build" : "tests",
+					"childIndexes" : 
+					[
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-tests-Debug-70e4927a02b591d5c1f8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "tests",
+					"targetIndexes" : 
+					[
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						33,
+						34,
+						35,
+						36,
+						37,
+						38,
+						39,
+						40,
+						41
+					]
+				},
+				{
+					"build" : "_deps/googletest-build",
+					"childIndexes" : 
+					[
+						3
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.googletest-build-Debug-61778c670cfd090453f2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-src"
+				},
+				{
+					"build" : "_deps/googletest-build/googlemock",
+					"childIndexes" : 
+					[
+						4
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.googletest-build.googlemock-Debug-a3f2cb77a7703be87ad6.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 2,
+					"source" : "build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-src/googlemock",
+					"targetIndexes" : 
+					[
+						3,
+						4,
+						5,
+						6,
+						7,
+						8
+					]
+				},
+				{
+					"build" : "_deps/googletest-build/googletest",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-_deps.googletest-build.googletest-Debug-f0df2b430dbeaf87a4bd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.13"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 3,
+					"source" : "build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/_deps/googletest-src/googletest",
+					"targetIndexes" : 
+					[
+						9,
+						10,
+						11,
+						12,
+						13,
+						14
+					]
+				},
+				{
+					"build" : "scenarios",
+					"jsonFile" : "directory-scenarios-Debug-4aaa5281c12ba36961b5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "scenarios",
+					"targetIndexes" : 
+					[
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						5
+					],
+					"name" : "TimeTrackerQt",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31,
+						32,
+						33,
+						34,
+						35,
+						36,
+						37,
+						38,
+						39,
+						40,
+						41,
+						42,
+						43,
+						44
+					]
+				},
+				{
+					"childIndexes" : 
+					[
+						2
+					],
+					"directoryIndexes" : 
+					[
+						2
+					],
+					"name" : "googletest-distribution",
+					"parentIndex" : 0
+				},
+				{
+					"childIndexes" : 
+					[
+						3
+					],
+					"directoryIndexes" : 
+					[
+						3
+					],
+					"name" : "gmock",
+					"parentIndex" : 1,
+					"targetIndexes" : 
+					[
+						3,
+						4,
+						5,
+						6,
+						7,
+						8
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						4
+					],
+					"name" : "gtest",
+					"parentIndex" : 2,
+					"targetIndexes" : 
+					[
+						9,
+						10,
+						11,
+						12,
+						13,
+						14
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "TimeTrackerQt::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-TimeTrackerQt-Debug-010a32216ba15a3c4c73.json",
+					"name" : "TimeTrackerQt",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "TimeTrackerQt_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-TimeTrackerQt_autogen-Debug-8d1dc6599ff60c32ca67.json",
+					"name" : "TimeTrackerQt_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "TimeTrackerQt_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-TimeTrackerQt_autogen_timestamp_deps-Debug-20211921a787478e3779.json",
+					"name" : "TimeTrackerQt_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "gmock::@0f7bb11d64f3678238c7",
+					"jsonFile" : "target-gmock-Debug-38217891a30027fa3336.json",
+					"name" : "gmock",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "gmock_autogen::@0f7bb11d64f3678238c7",
+					"jsonFile" : "target-gmock_autogen-Debug-b45205adff8923bfc352.json",
+					"name" : "gmock_autogen",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "gmock_autogen_timestamp_deps::@0f7bb11d64f3678238c7",
+					"jsonFile" : "target-gmock_autogen_timestamp_deps-Debug-b9067542a05bdcd3899c.json",
+					"name" : "gmock_autogen_timestamp_deps",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "gmock_main::@0f7bb11d64f3678238c7",
+					"jsonFile" : "target-gmock_main-Debug-bf400059fa80ef7f0787.json",
+					"name" : "gmock_main",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "gmock_main_autogen::@0f7bb11d64f3678238c7",
+					"jsonFile" : "target-gmock_main_autogen-Debug-226d11c5f68cfdb90c36.json",
+					"name" : "gmock_main_autogen",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "gmock_main_autogen_timestamp_deps::@0f7bb11d64f3678238c7",
+					"jsonFile" : "target-gmock_main_autogen_timestamp_deps-Debug-22a28df63b2d20ffc643.json",
+					"name" : "gmock_main_autogen_timestamp_deps",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "gtest::@1ea2dfc0605fe3ab2a3f",
+					"jsonFile" : "target-gtest-Debug-8bdf9062bdc4a058c9cb.json",
+					"name" : "gtest",
+					"projectIndex" : 3
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "gtest_autogen::@1ea2dfc0605fe3ab2a3f",
+					"jsonFile" : "target-gtest_autogen-Debug-4cfefacc66bb49a3cdf5.json",
+					"name" : "gtest_autogen",
+					"projectIndex" : 3
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "gtest_autogen_timestamp_deps::@1ea2dfc0605fe3ab2a3f",
+					"jsonFile" : "target-gtest_autogen_timestamp_deps-Debug-6d7e13f39980c834c8de.json",
+					"name" : "gtest_autogen_timestamp_deps",
+					"projectIndex" : 3
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "gtest_main::@1ea2dfc0605fe3ab2a3f",
+					"jsonFile" : "target-gtest_main-Debug-baaf6edc18c24e7b9c3d.json",
+					"name" : "gtest_main",
+					"projectIndex" : 3
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "gtest_main_autogen::@1ea2dfc0605fe3ab2a3f",
+					"jsonFile" : "target-gtest_main_autogen-Debug-ea783aa5838ac38ffd5e.json",
+					"name" : "gtest_main_autogen",
+					"projectIndex" : 3
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "gtest_main_autogen_timestamp_deps::@1ea2dfc0605fe3ab2a3f",
+					"jsonFile" : "target-gtest_main_autogen_timestamp_deps-Debug-dea3bac6e0ee34c0cc99.json",
+					"name" : "gtest_main_autogen_timestamp_deps",
+					"projectIndex" : 3
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "scenario_create_and_complete::@ba80617acfd4b114728e",
+					"jsonFile" : "target-scenario_create_and_complete-Debug-1d5280e960916de18a48.json",
+					"name" : "scenario_create_and_complete",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "scenario_create_and_complete_autogen::@ba80617acfd4b114728e",
+					"jsonFile" : "target-scenario_create_and_complete_autogen-Debug-05aa2df8f08030fdd58b.json",
+					"name" : "scenario_create_and_complete_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "scenario_create_and_complete_autogen_timestamp_deps::@ba80617acfd4b114728e",
+					"jsonFile" : "target-scenario_create_and_complete_autogen_timestamp_deps-Debug-5d59bd1dd6ed31c3fb32.json",
+					"name" : "scenario_create_and_complete_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "scenario_save_and_load::@ba80617acfd4b114728e",
+					"jsonFile" : "target-scenario_save_and_load-Debug-0c5291399cb34d0801fd.json",
+					"name" : "scenario_save_and_load",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "scenario_save_and_load_autogen::@ba80617acfd4b114728e",
+					"jsonFile" : "target-scenario_save_and_load_autogen-Debug-c3c2dc8ca5a6299dcb90.json",
+					"name" : "scenario_save_and_load_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "scenario_save_and_load_autogen_timestamp_deps::@ba80617acfd4b114728e",
+					"jsonFile" : "target-scenario_save_and_load_autogen_timestamp_deps-Debug-38abcbca76b483cc12f0.json",
+					"name" : "scenario_save_and_load_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "scenario_statistics_and_report::@ba80617acfd4b114728e",
+					"jsonFile" : "target-scenario_statistics_and_report-Debug-baf80ef217478610c7e8.json",
+					"name" : "scenario_statistics_and_report",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "scenario_statistics_and_report_autogen::@ba80617acfd4b114728e",
+					"jsonFile" : "target-scenario_statistics_and_report_autogen-Debug-c3f64171bf80970a769f.json",
+					"name" : "scenario_statistics_and_report_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "scenario_statistics_and_report_autogen_timestamp_deps::@ba80617acfd4b114728e",
+					"jsonFile" : "target-scenario_statistics_and_report_autogen_timestamp_deps-Debug-ac70c3202f51ee270905.json",
+					"name" : "scenario_statistics_and_report_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "scenario_timer_conflict::@ba80617acfd4b114728e",
+					"jsonFile" : "target-scenario_timer_conflict-Debug-4dbdc010c47d8e458b2a.json",
+					"name" : "scenario_timer_conflict",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "scenario_timer_conflict_autogen::@ba80617acfd4b114728e",
+					"jsonFile" : "target-scenario_timer_conflict_autogen-Debug-5da827e3f9850438a703.json",
+					"name" : "scenario_timer_conflict_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "scenario_timer_conflict_autogen_timestamp_deps::@ba80617acfd4b114728e",
+					"jsonFile" : "target-scenario_timer_conflict_autogen_timestamp_deps-Debug-6b631d3c055fc82d4273.json",
+					"name" : "scenario_timer_conflict_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_authmanager::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-test_authmanager-Debug-1ba675a95a905cabc8b6.json",
+					"name" : "test_authmanager",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_authmanager_autogen::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-test_authmanager_autogen-Debug-40b1d9d5d4a79516ba03.json",
+					"name" : "test_authmanager_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_authmanager_autogen_timestamp_deps::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-test_authmanager_autogen_timestamp_deps-Debug-d3f10b9390100ff82f38.json",
+					"name" : "test_authmanager_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_reports::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-test_reports-Debug-d504553600f3acd87a50.json",
+					"name" : "test_reports",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_reports_autogen::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-test_reports_autogen-Debug-816b7646eb35b2a2fb92.json",
+					"name" : "test_reports_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_reports_autogen_timestamp_deps::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-test_reports_autogen_timestamp_deps-Debug-4908ed0bff90e2deee3d.json",
+					"name" : "test_reports_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_statistics::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-test_statistics-Debug-973367ecb9179812125b.json",
+					"name" : "test_statistics",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_statistics_autogen::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-test_statistics_autogen-Debug-9bf33a3a31edfed17cf1.json",
+					"name" : "test_statistics_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_statistics_autogen_timestamp_deps::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-test_statistics_autogen_timestamp_deps-Debug-c3a3e5d0d6ca4ea5a996.json",
+					"name" : "test_statistics_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_task::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-test_task-Debug-c20d0926111bc696d88a.json",
+					"name" : "test_task",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_task_autogen::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-test_task_autogen-Debug-853dd6ff0a53615e0a25.json",
+					"name" : "test_task_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_task_autogen_timestamp_deps::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-test_task_autogen_timestamp_deps-Debug-d91d4db4e1725a75c054.json",
+					"name" : "test_task_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_taskmanager::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-test_taskmanager-Debug-6fd23a125b62dedf7c91.json",
+					"name" : "test_taskmanager",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_taskmanager_autogen::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-test_taskmanager_autogen-Debug-fa7c23b17020e012d69c.json",
+					"name" : "test_taskmanager_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "test_taskmanager_autogen_timestamp_deps::@a44f0ac069e85531cdee",
+					"jsonFile" : "target-test_taskmanager_autogen_timestamp_deps-Debug-bb0ab2aa47dac89ff7fb.json",
+					"name" : "test_taskmanager_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "timetracker_core::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-timetracker_core-Debug-29e8a8add13c655602d0.json",
+					"name" : "timetracker_core",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "timetracker_core_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-timetracker_core_autogen-Debug-4aa387289e8be9ffba0a.json",
+					"name" : "timetracker_core_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "timetracker_core_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-timetracker_core_autogen_timestamp_deps-Debug-7112472f17c2653c73bd.json",
+					"name" : "timetracker_core_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/TimeTracker_Qt_tests/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug",
+		"source" : "D:/TimeTracker_Qt_tests"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

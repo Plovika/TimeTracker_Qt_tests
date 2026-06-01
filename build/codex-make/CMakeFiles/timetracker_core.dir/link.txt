@@ -1,0 +1,2 @@
+C:\Users\Catherine\gcc\bin\ar.exe qc libtimetracker_core.a CMakeFiles/timetracker_core.dir/timetracker_core_autogen/mocs_compilation.cpp.obj CMakeFiles/timetracker_core.dir/src/Task.cpp.obj CMakeFiles/timetracker_core.dir/src/TaskManager.cpp.obj CMakeFiles/timetracker_core.dir/src/Statistics.cpp.obj CMakeFiles/timetracker_core.dir/src/Reports.cpp.obj CMakeFiles/timetracker_core.dir/src/AppFacade.cpp.obj CMakeFiles/timetracker_core.dir/src/AuthManager.cpp.obj
+C:\Users\Catherine\gcc\bin\ranlib.exe libtimetracker_core.a

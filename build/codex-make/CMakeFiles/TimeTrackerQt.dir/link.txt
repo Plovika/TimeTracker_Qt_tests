@@ -1,0 +1,3 @@
+D:\msys64\mingw64\bin\cmake.exe -E rm -f CMakeFiles\TimeTrackerQt.dir/objects.a
+C:\Users\Catherine\gcc\bin\ar.exe qc CMakeFiles\TimeTrackerQt.dir/objects.a @CMakeFiles\TimeTrackerQt.dir\objects1.rsp
+C:\Users\Catherine\gcc\bin\c++.exe -Wl,--whole-archive CMakeFiles\TimeTrackerQt.dir/objects.a -Wl,--no-whole-archive -o TimeTrackerQt.exe -Wl,--out-implib,libTimeTrackerQt.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\TimeTrackerQt.dir\linkLibs.rsp

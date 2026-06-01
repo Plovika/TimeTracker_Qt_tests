@@ -21,7 +21,10 @@ AuthManager& AuthManager::instance() {
 }
 
 void AuthManager::setStorageFile(const QString& filePath) {
-    m_storageFile = filePath;
+    if (filePath.trimmed().isEmpty()) {
+        return;
+    }
+    m_storageFile = QFileInfo(filePath).absoluteFilePath();
 }
 
 QString AuthManager::storageFile() const {

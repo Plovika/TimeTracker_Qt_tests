@@ -1,0 +1,86 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/msys64/mingw64/share/cmake/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.19045 - AMD64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "D:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "D:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: C:/Users/Catherine/gcc/bin/c++.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.exe"
+      
+      The CXX compiler identification is GNU, found in:
+        D:/TimeTracker_Qt_tests/build/codex-verify/CMakeFiles/4.0.1/CompilerIdCXX/a.exe
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/msys64/mingw64/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "D:/msys64/mingw64/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "D:/TimeTracker_Qt_tests/build/codex-verify/CMakeFiles/CMakeScratch/TryCompile-aovlsz"
+      binary: "D:/TimeTracker_Qt_tests/build/codex-verify/CMakeFiles/CMakeScratch/TryCompile-aovlsz"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/TimeTracker_Qt_tests/build/codex-verify/CMakeFiles/CMakeScratch/TryCompile-aovlsz'
+        
+        Run Build Command(s): D:/msys64/mingw64/bin/ninja.exe -v cmTC_74840
+        ninja: error: loading 'build.ninja': The system cannot find the file specified.\x0d
+        
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/msys64/mingw64/share/cmake/Modules/CMakeTestCXXCompiler.cmake:56 (try_compile)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Check for working CXX compiler: C:/Users/Catherine/gcc/bin/c++.exe"
+    directories:
+      source: "D:/TimeTracker_Qt_tests/build/codex-verify/CMakeFiles/CMakeScratch/TryCompile-ftsn43"
+      binary: "D:/TimeTracker_Qt_tests/build/codex-verify/CMakeFiles/CMakeScratch/TryCompile-ftsn43"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_COMPILER_WORKS"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/TimeTracker_Qt_tests/build/codex-verify/CMakeFiles/CMakeScratch/TryCompile-ftsn43'
+        
+        Run Build Command(s): D:/msys64/mingw64/bin/ninja.exe -v cmTC_055ea
+        ninja: error: loading 'build.ninja': The system cannot find the file specified.\x0d
+        
+        
+      exitCode: 1
+...

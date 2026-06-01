@@ -1,0 +1,4 @@
+scenario_save_and_load_autogen/timestamp: \
+	D:/TimeTracker_Qt_tests/scenarios/CMakeLists.txt \
+	D:/TimeTracker_Qt_tests/scenarios/scenario_save_and_load.cpp \
+	D:/msys64/mingw64/bin/cmake.exe

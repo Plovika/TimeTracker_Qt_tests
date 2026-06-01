@@ -1,0 +1,4 @@
+scenario_create_and_complete_autogen/timestamp: \
+	D:/TimeTracker_Qt_tests/scenarios/CMakeLists.txt \
+	D:/TimeTracker_Qt_tests/scenarios/scenario_create_and_complete.cpp \
+	D:/msys64/mingw64/bin/cmake.exe
